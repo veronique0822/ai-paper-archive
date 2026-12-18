@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>每日晨检 · 2026-12-18 · AI 论文猎手档案馆</title>
+<link rel="stylesheet" href="../../assets/site.css"/>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="../../index.html">← 返回档案馆主页</a>
+  <div class="kicker" style="margin-top:26px">DAILY SCOUT · 每日晨检</div>
+  <h1>每日晨检 · 2026-12-18</h1>
+  <div class="sub">2026-12-18 发布 ｜ 本期 9 条 ｜ 1 篇论文、8 条行业资讯</div>
+  <div class="trend"><div>🧬 头条属于 Anthropic：<b>Claude Conjectures 把「AI 提猜想、人类做验证」做成规模化产品</b>——数千个 Claude 智能体从公开生物数据中记录数百万条线索，精选数百条开放成目录，最高 1 亿美元资助独立验证；其中智能体提出的 RNA 引导 DNA 切割酶家族 FRIDGE 两周内即获实验验证。</div><div>🗣️ 全双工语音三连发：<b>Meta 开放 Muse Realtime Voice</b>（2 美分/分钟、AA 语音指数 87、异步委派架构），<b>Thinking Machines 发布 Inkling Interaction</b>（约 410B/11.6B 激活，边通话边调工具），加上前一日 Google Gemini Live 1/Duplex 1 登陆 Vercel——实时语音 Agent 的「快前台+慢后端」架构共识成形。</div><div>🎬 生成模型榜单战继续：<b>Muse Video 2 登顶 Artificial Analysis 六榜中五榜</b>（带音频文生视频领先 50 Elo）；<b>腾讯混元 Hy Image3.5 正式版</b> 2K 图 0.2 元/张、新增视觉指代「指哪改哪」，官方坦承与 GPT-Image 2.6 仍有差距。</div><div>🤖 硬科技与开源并进：<b>Physical Intelligence π1 把机器人任务时长从 39 秒拉到近 7 分钟</b>（动作原生预训练+跨本体零样本），同步完成 15 亿美元融资、估值 206 亿；<b>Mistral 5 双预览开源</b>（Nano 95B-A7B 单卡可跑、Flash 422B-A24B）。数学侧，Alpöge 借 Claude 完成的 41 项猜想证明通过 Lean 独立验证（1457 万行全过内核），但混淆代码引发「机器验真、人类验意」之争。监管侧，<b>Google 以创纪录 10 亿美元与 FTC 和解</b>，学校与家长获得「AI 开关」。</div></div>
+  <h2>本期条目</h2>
+  <!-- 每个条目按此结构排列 -->
+  <div class="paper">
+    <div class="meta">Anthropic · 2026-12-17</div>
+    <a class="ptitle" href="https://conjectures.claude.com">Anthropic 发布 Claude Conjectures：数千个 Claude 智能体产出数百条公开生物学猜想，最高 1 亿美元资助独立验证</a>
+    <p><b>一句话：</b>Anthropic 生命科学团队与数千个 Claude 智能体协作，从公开基因组、转录组、蛋白质组与蛋白结构数据中记录数百万条研究线索，精选数百条以「猜想」形式开放目录（附证据与数据包），并提供最高 1 亿美元资助与 Claude credits 供科学家独立验证；其中智能体提出的 RNA 引导 DNA 切割酶新家族 FRIDGE（两段各 5nt 的向导共同指定 8bp 靶点）在提出约两周后即获团队实验验证，另有动物基因组自剪接内含肽、候选第 23 种氨基酸等；论文《Scaling agentic discovery reveals anomalous biological phenomena》显示智能体发现效率随模型代际提升约 50 倍，配套开源 VIA-align（Apache 2.0）与宏基因组数据库连接器。</p>
+    <p><b>为什么值得看：</b>「AI 自己提科学猜想、人类负责验证」第一次有了规模化产品形态：智能体从「读文献的助手」变成「产出候选发现的引擎」，Anthropic 还用真金白银的资助把验证闭环交给社区——AI4Science 岗位的画像从「会跑流程的生信工程师」变成「能设计智能体研究战役的人」，这条线的招聘叙事今天改写。</p>
+    <div class="chips"><span class="chip c1">AI4Science</span><span class="chip c1">Agent</span><span class="chip c1">生命科学</span><span class="chip c1">新范式</span><span class="chip c2">Anthropic</span><span class="chip cg">难度：前沿</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Mistral AI · NVIDIA · 2026-12-17</div>
+    <a class="ptitle" href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview">Mistral 5 家族预览版开源：Nano 95B-A7B 单张 Hopper 可跑，Flash 422B-A24B 对标 DeepSeek/GLM/Qwen</a>
+    <p><b>一句话：</b>Mistral 发布 Mistral 5 家族（代号 NemoChonks）预览版并与 NVIDIA 合作开源：Nano 为 95B 总参/7B 激活 MoE（MXFP4 约 63GB），面向单张 H100/H200；Flash 为 422B 总参/24B 激活，Artificial Analysis Intelligence Index 得分 40.4，官方口径对标 DeepSeek、GLM、Qwen 最新模型。</p>
+    <p><b>为什么值得看：</b>欧洲旗舰开源阵营换代：「单卡可跑的 95B MoE」继续压低私有化部署门槛，Flash 422B 则把开源第一梯队的参数战又往上推一档；做开源模型选型与推理部署的人，这张对比表本周要重画。</p>
+    <div class="chips"><span class="chip c1">新模型</span><span class="chip c1">开源</span><span class="chip c1">MoE</span><span class="chip c1">推理部署</span><span class="chip c2">Mistral</span><span class="chip c2">NVIDIA</span><span class="chip cg">难度：进阶</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Meta · 2026-12-17</div>
+    <a class="ptitle" href="https://mlq.ai/news/meta-opens-muse-realtime-voice-api-to-developers-at-2-cents-per-minute/">Meta 开放 Muse Realtime Voice：语音到语音模型 2 美分/分钟，AA 语音指数 87 分</a>
+    <p><b>一句话：</b>Meta 把驱动 Muse 语音功能的语音到语音模型开放给开发者（模型 ID muse-realtime-voice-1.0），经 Meta Model API、LiveKit、Pipecat 可用：按秒计费 0.02 美元/分钟，200+ 声音、70+ 语言训练（11 种验证语言）；核心设计是「异步委派」——语音层保持对话，推理/检索/工具调用委派给后端文本模型或开发者自有 Agent，结果返回后自然接续；Artificial Analysis Speech-to-Speech Index 87 分（与 Gemini 4 Live 持平），实测 1.41 美元/输入音频小时（不足 Gemini 4 Live 的三分之一），但任务完成率 82.7% 落后头部约 8-13 个点。</p>
+    <p><b>为什么值得看：</b>语音 Agent 的架构共识正在成形：「快语音层 + 慢推理后端」分离，Meta 直接把这套架构做成按分钟计费的标准件——语音交互、Agent 平台岗位的面试题从此多了一个必须能聊的标准架构。</p>
+    <div class="chips"><span class="chip c1">语音</span><span class="chip c1">新模型</span><span class="chip c1">Agent</span><span class="chip c1">全双工</span><span class="chip c2">Meta</span><span class="chip cg">难度：进阶</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Meta · Artificial Analysis · 2026-12-17</div>
+    <a class="ptitle" href="https://artificialanalysis.ai/text-to-video">Meta Muse Video 2 登顶 Artificial Analysis 六个视频榜单中的五项第一</a>
+    <p><b>一句话：</b>Artificial Analysis 报告显示，Meta 的 Muse Video 2 在其六个视频榜单中的五个排名第一，其中文生视频（带音频）领先次优模型 50 Elo 以上；Muse Video 2 与 Muse Image 2 于 12 月 16 日发布，视频带声音、时长 4-30 秒，定价 0.08 美元/秒，图像 0.01 美元/张。</p>
+    <p><b>为什么值得看：</b>视频生成榜首本周再次易主：继上周 PixVerse V7 之后 Meta 一口气拿下五榜，「带音频的文生视频」成为拉开差距的新维度；视频模型选型评估表继续按周更新。</p>
+    <div class="chips"><span class="chip c1">视频生成</span><span class="chip c1">评测</span><span class="chip c1">新模型</span><span class="chip c2">Meta</span><span class="chip cg">难度：入门</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">腾讯混元 · 2026-12-17</div>
+    <a class="ptitle" href="https://hy.tencent.com/research/hy-image35">腾讯混元 Hy Image3.5 正式版：2K 图 0.2 元/张，新增视觉指代、透明图与组图生成</a>
+    <p><b>一句话：</b>12 月 17 日腾讯混元发布 Hy Image3.5 正式版，较 9 月 preview 全面提升文生图与图生图的可控性、一致性与图像质量（内部数百名设计师盲测：文生图 +20%、图生图 +27%、多轮一致性近 +50%），新增视觉指代（框选/涂抹/箭头划定区域直接改图）、透明图（Alpha 通道）与组图生成三项能力，支持 10 余种语言指令与画面文字渲染；定位 Agentic 创作工作流，已上线元宝、WorkBuddy、Miora、ima 等应用，腾讯云 API 2K 图像 0.20 元/张（国际版 0.032 美元/张）；官方坦承与 GPT-Image 2.6-sunburst-max 仍有差距。</p>
+    <p><b>为什么值得看：</b>国产生图从「创意玩具」转向「可交付的生产工具」：视觉指代把编辑门槛从写提示词降到「指哪改哪」，0.2 元/张的定价继续压电商物料成本线；官方公开承认与 GPT-Image 2.6 的差距，反而让这份路线图更可信。</p>
+    <div class="chips"><span class="chip c1">图像生成</span><span class="chip c1">新模型</span><span class="chip c1">Agent</span><span class="chip c1">性价比</span><span class="chip c2">腾讯混元</span><span class="chip cg">难度：入门</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Anthropic · MIT · 2026-12-17</div>
+    <a class="ptitle" href="https://techbytes.app/posts/anthropic-releases-intentionally-obfuscated-lean-proofs-for-claimed-statements/">Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证：1457 万行代码全过内核检查</a>
+    <p><b>一句话：</b>MIT 数学家 Andrew Sutherland 用 Claude Code 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明（涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等）：15 个 Lean 工程、100,327 个模块、共 14,577,554 行代码（14 个 tar 包 225MB，12 月 14 日完成全部检查），全部通过 Lean 内核及多个独立检查器，且仅使用 Lean 三条标准公理、未引入自定义公理；但数学界同时批评其代码被刻意混淆——内核认可「证明了所写命题」，命题是否等价于原猜想仍需人工审读。</p>
+    <p><b>为什么值得看：</b>AI 形式化数学走到「机器验真、人类验意」的分水岭：1457 万行证明全过内核是规模里程碑，而「混淆代码」争议把新的信任问题摆上台面——验证链的最后一环从「检查证明」变成「检查命题表述」，这是形式化数学与 AI 安全交叉的最新谈资。</p>
+    <div class="chips"><span class="chip c1">数学</span><span class="chip c1">形式化验证</span><span class="chip c1">AI4Science</span><span class="chip c1">Agent</span><span class="chip c2">Anthropic</span><span class="chip cg">难度：前沿</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Physical Intelligence · 2026-12-17</div>
+    <a class="ptitle" href="https://www.forbes.com/sites/annatong/2026/12/16/robot-startup-physical-intelligence-raises-15-billion-at-206-billion-valuation/">Physical Intelligence 发布 π1：机器人「任务时长」从 39 秒拉到近 7 分钟，同步完成 15 亿美元融资、估值 206 亿</a>
+    <p><b>一句话：</b>Physical Intelligence 发布机器人基础模型 π1（80 亿参数理解核心），首次采用「动作原生多模态预训练」——把机器人动作与文本、图像、视频从头一起训练，而非在现成视觉语言模型上嫁接控制；按 METR 式「50% 任务进度时长」度量，π1 任务时长近 7 分钟（6 分 53 秒），约为八个月前 π0.7（39 秒）的十倍，可从自身错误中恢复；300+ 条未见场景指令测试，演示切西葫芦、萃取浓缩咖啡、组装线束；跨本体零样本：未训练的 Dexmate 与 FANUC 工业臂任务进度 94%/96%（π0.7 仅 42%/20%）；权重不开源，经 10 月开放的 API beta（申请制）提供；同步完成 15 亿美元融资（Avenir、Lux 领投），估值 206 亿美元。</p>
+    <p><b>为什么值得看：</b>具身智能的「METR 时刻」：任务时长从秒级跨到分钟级，且换机器人不用重训——「通用机器人大脑」叙事第一次有了可对外度量的曲线；15 亿美元、206 亿估值说明资本在为「模型先行、收入后置」的研究路线定价，机器人基础模型岗位继续高热。</p>
+    <div class="chips"><span class="chip c1">具身智能</span><span class="chip c1">机器人</span><span class="chip c1">基础模型</span><span class="chip c1">融资</span><span class="chip c2">Physical Intelligence</span><span class="chip cg">难度：进阶</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Google · 美国 FTC · 2026-12-17</div>
+    <a class="ptitle" href="https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law">Google 与 FTC 达成创纪录 10 亿美元和解：Gemini 默认向 13 岁以下儿童开启被控违反 COPPA，学校可获得「无 AI 搜索」</a>
+    <p><b>一句话：</b>美国 FTC 12 月 17 日宣布与 Google 达成 10 亿美元拟议和解——COPPA（儿童在线隐私保护规则）史上最大罚单：FTC 指控 Google 未充分告知并征得家长同意即为 13 岁以下儿童默认开启 Gemini 聊天机器人及搜索 AI 功能，且明知 13-17 岁版本会让低龄儿童接触不当内容仍「有意识地把家长排除在决策之外」；和解要求 Google 提供家长/学校可关闭 AI Overview、AI Mode、Gemini 的开关，为学校提供无 AI 聊天功能的搜索版本，并删除未经家长同意收集的儿童数据（不认错和解，待法官批准）。</p>
+    <p><b>为什么值得看：</b>监管机构第一次用「默认开启」这个产品设计决策开刀：罚单金额之外，真正的先例是「家长和学校拥有 AI 开关」成为和解条款——AI 产品的合规设计（年龄分层、默认状态、可关闭性）从今天起有了 10 亿美元量级的定价。</p>
+    <div class="chips"><span class="chip c1">监管</span><span class="chip c1">隐私</span><span class="chip c1">合规</span><span class="chip c1">AI产品</span><span class="chip c2">Google</span><span class="chip cg">难度：入门</span></div>
+  </div>
+  <div class="paper">
+    <div class="meta">Thinking Machines Lab · 2026-12-17</div>
+    <a class="ptitle" href="https://explainx.ai/blog/inkling-interaction-thinking-machines-full-duplex-voice-video-model-playground-api-waitlist-december-2026">Thinking Machines 发布 Inkling Interaction：约 410B（11.6B 激活）全双工模型，边通话边调用工具</a>
+    <p><b>一句话：</b>Thinking Machines Lab 12 月 17 日开放 Inkling Interaction 试用：基于 Inkling 2 家族（约 410B 总参、约 11.6B 激活），主打全双工实时语音/视频/屏幕交互——对话不中断的情况下并行调用工具、处理后台任务，并支持并行输出；官方工具调用测试中单模型得分 57.0（挂后端文本模型反而 55.5），提示「保持对话流畅」与「后台任务正确完成」仍是两种需要分别优化的能力。</p>
+    <p><b>为什么值得看：</b>本周「全双工+后台委派」三连发的第三家（Google Gemini Live、Meta Muse Realtime Voice 之后）：实时交互模型成为 2026 年末最拥挤的模型品类，而 TML 的诚实数据（挂后端反而掉分）提醒：语音前台与推理后端的配合远未调顺，这正是语音 Agent 工程岗的机会所在。</p>
+    <div class="chips"><span class="chip c1">新模型</span><span class="chip c1">全双工</span><span class="chip c1">语音</span><span class="chip c1">Agent</span><span class="chip c2">Thinking Machines</span><span class="chip cg">难度：进阶</span></div>
+  </div>
+  <div class="end"><div class="t">收录信息</div><p>【晨检快照】日期： 2026-12-18 ｜ 时间窗口： 2026-12-17 08:00 ~ 2026-12-18 08:00 ｜ 本期 9 条（1 篇论文、8 条行业资讯）｜ 入选： Claude Conjectures(conjectures.claude.com) ｜ Mistral 5 Nano/Flash 预览（Hugging Face) ｜ Muse Realtime Voice(MLQ/Meta) ｜ Muse Video 2 五榜第一（Artificial Analysis) ｜ 腾讯混元 Hy Image3.5（腾讯官方） ｜ Alpöge 41 项证明 Lean 验证（techbytes/IT之家） ｜ Physical Intelligence π1(Forbes) ｜ Google FTC 10 亿美元和解（FTC 官网） ｜ Inkling Interaction(explainx) ｜ 去重： 已对 data.js 全量条目按 url/标题查重，无重复（昨日已收录四州诉讼与 DeepSeek 1214，本期不再重复）。</p></div>
+  <div class="foot">AI 论文猎手 · 个人学习档案馆 · 由定时任务自动维护</div>
+</div>
+</body></html>
